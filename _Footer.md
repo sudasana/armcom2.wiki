@@ -1,0 +1,1 @@
+[ArmCom2 Twitter](https://twitter.com/armouredcmdr) - [Dev Blog and Windows Download](https://www.armouredcommander.com/blog/)
